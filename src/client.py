@@ -110,7 +110,7 @@ class RapidPipelineClient:
             status = response["data"]["upload_status"]
             if status == "complete":
                 return True
-            elif status not in ["waiting", "unzipping", "analysing"]:
+            elif status not in ["waiting", "unzipping", "analysing", "dataprepping"]:
                 print(f"Unexpected status: {status}")
                 return False
 
